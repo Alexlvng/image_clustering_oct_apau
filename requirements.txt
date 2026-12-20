@@ -1,8 +1,10 @@
 numpy
 pandas
 matplotlib
-scikit-learn
+scikit-learn>=1.3   # HDBSCAN se incluye desde la 1.3
 umap-learn
 scipy
 seaborn
 plotly
+pillow
+jupyter
